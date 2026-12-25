@@ -1,0 +1,1 @@
+Log người thực hiện cung cấp: npm test: 7 passing (779ms). npm run coverage: 7 passing (326ms); HardhatEVM 2.22.19; solidity-coverage 0.8.14; compiler EVM Shanghai; statements 100%, branches 60%, functions 100%, lines 100%. Node v25.9.0 unsupported warning. Đây là bản tóm tắt log, không phải console log đầy đủ.

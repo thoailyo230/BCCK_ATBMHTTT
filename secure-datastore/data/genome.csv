@@ -1,0 +1,5 @@
+gene,variant,drug,outcome,relation,sideeffect
+HLA-B,57,abacavir,improved,yes,no
+CYP3A5,52,pegloticase,unchanged,yes,yes
+CYP3A5,53,pegloticase,unchanged,yes,yes
+CYP3A5,53,abacavir,unchanged,yes,yes

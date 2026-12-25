@@ -1,0 +1,9 @@
+paper,method,artifact,scope
+10.3390/app13095282 Algorithm 1,role checks,contracts/Datastore.sol,adapted
+10.3390/app13095282 Algorithm 2,tag index,contracts/Datastore.sol,adapted
+10.3390/app13095282 Table 1,4 Genome cases,results/original/paper_comparison.csv,selected comparison
+10.3390/app13095282 Figure 8-9,IPFS CID,scripts/privacy.js,adapted
+10.3390/app13095282 Figure 11,11 sizes,results/original/raw.csv,selected comparison
+10.1093/cybsec/tyaf002,privacy and deletion concepts,docs/RESEARCH.md,conceptual mapping only
+extension,AES and managed revocation,results/original/raw.csv,local prototype
+extension,offline IPFS deletion,results/original/ipfs_delete_test.json,one observed sample

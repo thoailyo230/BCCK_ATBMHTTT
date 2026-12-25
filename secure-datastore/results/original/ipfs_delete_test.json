@@ -1,0 +1,17 @@
+{
+  "tested_at_utc": "2026-12-08T02:56:15.909Z",
+  "scope": "isolated local offline IPFS repo",
+  "cid": "bafkreie2c2cltfcl5jeeafwqc6rh6jhsw62yraeaoyxuvkfczflgg5nj2e",
+  "payload_sha256": "9a1684b9944bea484016d017a27f24f2b7b5888080762f4aa8a2c9566375a9d1",
+  "readable_before_unpin": true,
+  "unpinned": true,
+  "repo_gc_completed": true,
+  "readable_after_gc": false,
+  "expected_local_deletion_confirmed": true,
+  "read_error_after_gc": "IPFS cat: 500 {\"Message\":\"block was not found locally (offline): ipld: could not find bafkreie2c2cltfcl5jeeafwqc6rh6jhsw62yraeaoyxuvkfczflgg5nj2e\",\"Code\":0,\"Type\":\"error\"}\n",
+  "limitation": "This confirms removal only from this isolated local repo. It does not prove global erasure or deletion from other peers or copies.",
+  "gc_log": [
+    "{\"Key\":{\"/\":\"bafkreid77ncc36pycw4p5f4dyd4vrb7ie7gz334ydewsipvz32thpsahoq\"}}",
+    "{\"Key\":{\"/\":\"bafkreie2c2cltfcl5jeeafwqc6rh6jhsw62yraeaoyxuvkfczflgg5nj2e\"}}"
+  ]
+}

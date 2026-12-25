@@ -1,0 +1,18 @@
+{
+  "source": "Synthetic ASCII; genome: paper section 5.1, CC BY 4.0",
+  "schema": {
+    "seed": "integer",
+    "size": "ASCII bytes",
+    "payload": "string"
+  },
+  "files": [
+    {
+      "path": "data/synthetic.json",
+      "sha256": "e93951903583bb4aa0082984b6baabba73b378afb082d4b51aa14932fbb88cb9"
+    },
+    {
+      "path": "data/genome.csv",
+      "sha256": "69610f89c565f663cec2df64784a6e3b5340156f1ec38e09fb2e2b7c0dc9a199"
+    }
+  ]
+}

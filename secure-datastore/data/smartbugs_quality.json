@@ -1,0 +1,30 @@
+{
+  "source": "https://github.com/smartbugs/smartbugs-curated",
+  "commit": "230e649123477eff332742a59a1c7cc6dc286cab",
+  "manifest_created_utc": "2026-12-08T02:45:59.765839+00:00",
+  "total": 143,
+  "unique_exact": 143,
+  "duplicates_exact": 0,
+  "sha256_matches_in_uploaded_dataset": 143,
+  "categories": {
+    "access_control": 18,
+    "arithmetic": 15,
+    "bad_randomness": 8,
+    "denial_of_service": 6,
+    "front_running": 4,
+    "other": 3,
+    "reentrancy": 31,
+    "short_addresses": 1,
+    "time_manipulation": 5,
+    "unchecked_low_level_calls": 52
+  },
+  "bytes": 518640,
+  "empty_files": 0,
+  "repository_license_file": "Apache-2.0",
+  "repository_license_sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
+  "spdx_markers": {
+    "no SPDX marker": 143
+  },
+  "label_manifest_sha256": "b6186817f5ac4506fb81338047b45c54ea8c12b56db3e88647e561f4f505a308",
+  "note": "Repo license does not establish each third-party contract license; raw contracts are not redistributed. No machine learning or train/test split; semantic duplicates not checked."
+}

@@ -1,0 +1,14 @@
+{
+  "node": "v25.9.0",
+  "platform": "win32",
+  "cpu": "Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz",
+  "ram": 17106173952,
+  "compiler": "0.8.24",
+  "optimizer": 200,
+  "evm": "shanghai",
+  "seeds": [
+    11,
+    22,
+    33
+  ]
+}

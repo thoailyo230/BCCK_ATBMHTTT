@@ -1,0 +1,23 @@
+{
+  "name": "secure-datastore-lab",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "prepare:data": "node scripts/data.js",
+    "demo": "hardhat run scripts/demo.js",
+    "experiment": "hardhat run scripts/experiment.js",
+    "summary": "python scripts/summary.py",
+    "verify": "python scripts/verify.py",
+    "delete:local": "node scripts/ipfs-delete-test.js",
+    "lock:env": "npm install --package-lock-only"
+  },
+  "devDependencies": {
+    "hardhat": "2.22.19",
+    "@nomicfoundation/hardhat-ethers": "3.0.8",
+    "ethers": "6.13.5",
+    "solc": "0.8.24",
+    "solidity-coverage": "0.8.14"
+  }
+}
